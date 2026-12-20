@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+node_modules/

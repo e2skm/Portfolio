@@ -6,7 +6,8 @@ export const site = {
   location: 'South Africa',
   email: import.meta.env.VITE_CONTACT_EMAIL || '',
   whatsapp: import.meta.env.VITE_WHATSAPP_NUMBER || '',
-  formspreeId: import.meta.env.VITE_FORMSPREE_ID || '',
+  // Contact form endpoint: https://formspree.io/f/xpprkdwl (can be overridden in .env)
+  formspreeId: import.meta.env.VITE_FORMSPREE_ID || 'xpprkdwl',
   github: 'https://github.com/e2skm',
   linkedin: 'https://www.linkedin.com/in/itumeleng-sekoma-633a1a243',
   kaggle: 'https://www.kaggle.com/itumelengsekoma',

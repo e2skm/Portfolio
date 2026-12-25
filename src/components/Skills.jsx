@@ -13,7 +13,11 @@ export default function Skills() {
               <h3>{g.title}</h3>
               <ul>
                 {g.items.map((s) => (
-                  <li key={s.name} className="skill">
+                  <li
+                    key={s.name}
+                    className="skill"
+                    style={s.color ? { '--ic': s.color, '--ic-dark': s.colorDark || s.color } : undefined}
+                  >
                     <s.icon aria-hidden="true" />
                     {s.name}
                   </li>
